@@ -6,7 +6,7 @@ ArcadiaX lets gamers **discover, rate, and support indie developers** through a 
 ---
 
 ## 🚀 Live Demo
-🔗 [https://gamehub-arcadiax.netlify.app](https://arcadiaxx.netlify.app/)
+🔗 [https:/arcadiaxx.netlify.app](https://arcadiaxx.netlify.app/)
 
 ---
 
