@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Call of duty Black Ops",
+    "coverPhoto": "https://i.ibb.co.com/N28k6yXk/cod-blackops.webp",
+    "category": "Racing",
+    "downloadLink": "https://example.com/neon-drift",
+    "description": "Synthwave streets and precision drifting.",
+    "ratings": "4.8",
+    "developer": "Activision"
+  },
+  {
+    "id": "2",
+    "title": "Call of duty Mobile",
+    "coverPhoto": "https://i.ibb.co.com/fdLDpvRF/cod-mobile.webp",
+    "category": "Puzzle",
+    "downloadLink": "https://example.com/echo-vault",
+    "description": "Temporal puzzles and shifting rooms.",
+    "ratings": "4.7",
+    "developer": "Activision"
+  },
+  {
+    "id": "3",
+    "title": "Boom Beach",
+    "coverPhoto": "https://i.ibb.co.com/Q3XTSRY0/boom-beach.webp",
+    "category": "FPS",
+    "downloadLink": "https://example.com/zero-horizon",
+    "description": "Low-grav arenas and tactical aim.",
+    "ratings": "4.6",
+    "developer": "Supercell"
+  },
+  {
+    "id": "4",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://i.ibb.co.com/1fXx1jDP/coc.webp",
+    "category": "RPG",
+    "downloadLink": "https://example.com/skyline-saga",
+    "description": "Vertical cities and branching quests.",
+    "ratings": "4.5",
+    "developer": "Supercell"
+  },
+  {
+    "id": "5",
+    "title": "Shadow Fight 3",
+    "coverPhoto": "https://i.ibb.co.com/tkq8K1w/shadow-arena.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://example.com/circuit-breaker",
+    "description": "Energy economies and map control.",
+    "ratings": "4.4",
+    "developer": "Nekki"
+  },
+  {
+    "id": "6",
+    "title": "Shadow Fight Arena",
+    "coverPhoto": "https://i.ibb.co.com/nqDpgqNC/shadow-fight-3.webp",
+    "category": "Adventure",
+    "downloadLink": "https://example.com/afterlight",
+    "description": "Ruins, relics, and soft sci-fi.",
+    "ratings": "4.3",
+    "developer": "Nekki"
+  }
+]

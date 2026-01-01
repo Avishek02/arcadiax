@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+    color-scheme: light;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+    background: #F7F9FC;
+    color: #0F172A;
+}
+
+.grad-hero {
+    background: radial-gradient(1200px 600px at 10% 0%, rgba(59, 130, 246, .20), transparent 60%), radial-gradient(1200px 600px at 90% 10%, rgba(139, 92, 246, .18), transparent 60%);
+}
+
+.card-glass {
+    backdrop-filter: saturate(140%) blur(8px);
+    background: rgba(255, 255, 255, .65);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, .06);
+    border: 1px solid rgba(15, 23, 42, .06);
+}
+
+
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.animate-gradient {
+    background-size: 200% 200%;
+    animation: gradientShift 5s ease infinite;
+}
