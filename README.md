@@ -6,12 +6,12 @@ ArcadiaX lets gamers **discover, rate, and support indie developers** through a 
 ---
 
 ## 🚀 Live Demo
-🔗 [https://gamehub-arcadiax.netlify.app](https://gamehub-arcadiax.netlify.app)
+🔗 [https://gamehub-arcadiax.netlify.app](https://arcadiaxx.netlify.app/)
 
 ---
 
 ## 🧠 Purpose
-This project was built as an advanced **single-page application (SPA)** for an assignment focused on:
+This project was built as an advanced **single-page application (SPA)** `focused on:
 - Firebase authentication and protected routes  
 - Responsive UI/UX with TailwindCSS  
 - Dynamic JSON-based content loading  
